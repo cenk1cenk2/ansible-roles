@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@cenk1cenk2/cz-cc':
-        specifier: ^3.0.14
-        version: 3.0.14
+        specifier: ^3.0.19
+        version: 3.0.19
       prettier:
         specifier: ^3.10.1
         version: 3.10.2
@@ -25,9 +25,13 @@ packages:
     resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
 
-  '@cenk1cenk2/cz-cc@3.0.14':
-    resolution: {integrity: sha512-kbr8UL7c2IswqsNXIKUaIgJZpTeG0Sg6ydSWBvFW+YhyLOEnBvBrDINemfnBIPMhCvZof33pJZsiBVg4iT3IXg==}
+  '@cenk1cenk2/cz-cc@3.0.19':
+    resolution: {integrity: sha512-CQCMVdPIw1CuwOpDlGEtGiv4lm0wWZHF8TJ7NqHMkvS6hOx+dlnGwoA2pLtCMOnNYB3yIBYUoKrrnf7D5LD+Eg==}
     engines: {node: '>= 24'}
+
+  '@commitizen/config@1.0.1':
+    resolution: {integrity: sha512-nkXmq73uBNg/PJ7PNVNUZmNIhOWgPYPxxt2QZug57hjGwLU92t169eW87cG5hPtYnJVOhBW4O/aKy05PkCFYHQ==}
+    engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
 
   '@commitlint/config-validator@21.3.0':
     resolution: {integrity: sha512-7xpkUIhTOrkZAZ89Qdflb3FuZNFe1wFLF17qqxCUJUtw6X6jLZk1ziIj+fzAeW64KaMW/T5MHHa/KaQCoCghqw==}
@@ -192,12 +196,12 @@ packages:
       '@types/node':
         optional: true
 
-  '@listr2/prompt-adapter-inquirer@4.3.4':
-    resolution: {integrity: sha512-YUVWxHCRhhWkViokqbhCZDNrQ8aZ9q5Rh7XfZXWJGb60AtNvE17zceQl3f8MnGZyLonQdxo4vyWlQn/LVZuNRg==}
-    engines: {node: '>=22.13.0'}
+  '@listr2/prompt-adapter-inquirer@5.0.2':
+    resolution: {integrity: sha512-4spntPxKtOXQaxWfRfK5CUqNJD8zDouFtGhsshh/B04f0ycXWB1TLKYnInTfk18fFR1IHMcRgbPNnE49NTWh/g==}
+    engines: {node: ^22.24.0 || ^24.24.0 || >=26.15.0}
     peerDependencies:
       '@inquirer/prompts': '>= 3 < 9'
-      listr2: ^11.0.0
+      listr2: ^12.0.0
 
   '@simple-libs/stream-utils@2.0.0':
     resolution: {integrity: sha512-fCTuZK4QBa+39Oz9l4OGfJfz+GpwCp3AqO7Zch3to99xHPgstVsRFpeQ8LNd2o1Gv8raL2mCFwiaHh7bFSp5DQ==}
@@ -333,6 +337,11 @@ packages:
     engines: {node: '>= 18'}
     hasBin: true
 
+  commitizen@5.1.0:
+    resolution: {integrity: sha512-skdr54PGnh/S+SjtqXJiWGs4XnDPDEIw4kwDjPpsGK8JYeugCtnD3hpBzOGrQZHfxOzbGYmHQQgWWscBfcpdPw==}
+    engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
+    hasBin: true
+
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
@@ -360,6 +369,14 @@ packages:
   dedent@0.7.0:
     resolution: {integrity: sha512-Q6fKUPqnAHAyhiUgFU7BUzLiv0kd8saH9al7tnu5Q/okj6dnupxyTgFIBjVzJATdfIAm9NAsvXNzjaKa+bxVyA==}
 
+  dedent@1.7.2:
+    resolution: {integrity: sha512-WzMx3mW98SN+zn3hgemf4OzdmyNhhhKz5Ay0pUfQiMQ3e1g+xmTJWp/pKdwKVXhdSkAEGIIzqeuWrL3mV/AXbA==}
+    peerDependencies:
+      babel-plugin-macros: ^3.1.0
+    peerDependenciesMeta:
+      babel-plugin-macros:
+        optional: true
+
   defaults@1.0.4:
     resolution: {integrity: sha512-eFuaLoy/Rxalv2kr+lqMlUnrDWV+3j4pljOIJgLIhI058IQfWJ7vXhyEIHu+HtC738klGALYxOKDO0bQP3tg8A==}
 
@@ -370,6 +387,10 @@ packages:
   detect-indent@6.1.0:
     resolution: {integrity: sha512-reYkTUJAZb9gUuZ2RvVCNhVHdg62RHnJ7WJl8ftMi4diZ6NWlciOzQN88pUhSELEwflJht4oQDv0F0BMlwaYtA==}
     engines: {node: '>=8'}
+
+  detect-indent@7.0.2:
+    resolution: {integrity: sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==}
+    engines: {node: '>=12.20'}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -747,6 +768,10 @@ packages:
     resolution: {integrity: sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==}
     engines: {node: '>=8'}
 
+  strip-json-comments@5.1.0:
+    resolution: {integrity: sha512-ErcwpJBYr8EfX/Br7JauOIGXoRE92w0hVtuS9j92UFgbATxA+WRSIZksSUDzEeItfWB/0QCEprTZT55RSINUHQ==}
+    engines: {node: '>=22'}
+
   supports-color@5.5.0:
     resolution: {integrity: sha512-QjVjwdXIt408MIiAqCX4oUKsgU2EqAGzs2Ppkm4aQYbjm+ZEWEcW4SfFNTr4uMNZma0ey4f5lgLrkB0aX0QMow==}
     engines: {node: '>=4'}
@@ -810,17 +835,22 @@ snapshots:
   '@babel/helper-validator-identifier@7.29.17':
     optional: true
 
-  '@cenk1cenk2/cz-cc@3.0.14':
+  '@cenk1cenk2/cz-cc@3.0.19':
     dependencies:
       '@inquirer/prompts': 8.8.2
-      '@listr2/prompt-adapter-inquirer': 4.3.4(@inquirer/prompts@8.8.2)(listr2@11.4.1)
-      commitizen: 4.3.2
+      '@listr2/prompt-adapter-inquirer': 5.0.2(@inquirer/prompts@8.8.2)(listr2@11.4.1)
+      commitizen: 5.1.0
       conventional-commit-types: 3.0.0
       find-git-root: 1.1.0
       listr2: 11.4.1
     transitivePeerDependencies:
       - '@types/node'
+      - babel-plugin-macros
       - typescript
+
+  '@commitizen/config@1.0.1':
+    dependencies:
+      strip-json-comments: 5.1.0
 
   '@commitlint/config-validator@21.3.0':
     dependencies:
@@ -958,7 +988,7 @@ snapshots:
 
   '@inquirer/type@4.3.2': {}
 
-  '@listr2/prompt-adapter-inquirer@4.3.4(@inquirer/prompts@8.8.2)(listr2@11.4.1)':
+  '@listr2/prompt-adapter-inquirer@5.0.2(@inquirer/prompts@8.8.2)(listr2@11.4.1)':
     dependencies:
       '@inquirer/prompts': 8.8.2
       '@inquirer/type': 4.3.2
@@ -1104,6 +1134,20 @@ snapshots:
       - '@types/node'
       - typescript
 
+  commitizen@5.1.0:
+    dependencies:
+      '@commitizen/config': 1.0.1
+      cachedir: 2.4.0
+      cz-conventional-changelog: 3.3.0
+      dedent: 1.7.2
+      detect-indent: 7.0.2
+      inquirer: 8.2.7
+      minimist: 1.2.8
+    transitivePeerDependencies:
+      - '@types/node'
+      - babel-plugin-macros
+      - typescript
+
   concat-map@0.0.1: {}
 
   conventional-commit-types@3.0.0: {}
@@ -1137,6 +1181,8 @@ snapshots:
 
   dedent@0.7.0: {}
 
+  dedent@1.7.2: {}
+
   defaults@1.0.4:
     dependencies:
       clone: 1.0.4
@@ -1144,6 +1190,8 @@ snapshots:
   detect-file@1.0.0: {}
 
   detect-indent@6.1.0: {}
+
+  detect-indent@7.0.2: {}
 
   emoji-regex@8.0.0: {}
 
@@ -1530,6 +1578,8 @@ snapshots:
   strip-bom@4.0.0: {}
 
   strip-json-comments@3.1.1: {}
+
+  strip-json-comments@5.1.0: {}
 
   supports-color@5.5.0:
     dependencies:
