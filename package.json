@@ -14,6 +14,6 @@
   },
   "devDependencies": {
     "@cenk1cenk2/cz-cc": "^3.0.19",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   }
 }
