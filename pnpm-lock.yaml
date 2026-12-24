@@ -159,15 +159,6 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/type@4.3.2':
-    resolution: {integrity: sha512-8qv52TJcz1pUvUcZ4VFJ2xSQQEI3DVbCUJFfVORQ6qAqgb8XaUuNZaZ6ET3D8p9ZBv2dWvNAKPamXNYk+o2vig==}
-    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
-    peerDependencies:
-      '@types/node': '>=18'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
-
   '@inquirer/type@5.1.0':
     resolution: {integrity: sha512-6GiRugio+hNwfI5Y+qWSh0zYASS1lIHk375187xFJOQO6YDWOXaJH6ZlG+tVCGeRXL0OdGVpGy1UaG+jqKhVzQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
@@ -177,11 +168,11 @@ packages:
       '@types/node':
         optional: true
 
-  '@listr2/prompt-adapter-inquirer@5.0.2':
-    resolution: {integrity: sha512-4spntPxKtOXQaxWfRfK5CUqNJD8zDouFtGhsshh/B04f0ycXWB1TLKYnInTfk18fFR1IHMcRgbPNnE49NTWh/g==}
+  '@listr2/prompt-adapter-inquirer@5.0.3':
+    resolution: {integrity: sha512-bKwpMl3J106JkHBfxOMjH9jc4Veffaai4WKsru0HklgmVta6t1ErP5eZUDO1xzFkj9hxur+hBc/pixiQvH9Z1A==}
     engines: {node: ^22.24.0 || ^24.24.0 || >=26.15.0}
     peerDependencies:
-      '@inquirer/prompts': '>= 3 < 9'
+      '@inquirer/prompts': '>= 3 < 11'
       listr2: ^12.0.0
 
   ansi-escapes@4.3.2:
@@ -465,7 +456,7 @@ snapshots:
   '@cenk1cenk2/cz-cc@3.0.25':
     dependencies:
       '@inquirer/prompts': 10.0.2
-      '@listr2/prompt-adapter-inquirer': 5.0.2(@inquirer/prompts@10.0.2)(listr2@12.1.0)
+      '@listr2/prompt-adapter-inquirer': 5.0.3(@inquirer/prompts@10.0.2)(listr2@12.1.0)
       commitizen: 6.1.0
       conventional-commit-types: 3.0.0
       find-git-root: 1.1.0
@@ -570,14 +561,12 @@ snapshots:
       '@inquirer/figures': 3.0.0
       '@inquirer/type': 5.1.0
 
-  '@inquirer/type@4.3.2': {}
-
   '@inquirer/type@5.1.0': {}
 
-  '@listr2/prompt-adapter-inquirer@5.0.2(@inquirer/prompts@10.0.2)(listr2@12.1.0)':
+  '@listr2/prompt-adapter-inquirer@5.0.3(@inquirer/prompts@10.0.2)(listr2@12.1.0)':
     dependencies:
       '@inquirer/prompts': 10.0.2
-      '@inquirer/type': 4.3.2
+      '@inquirer/type': 5.1.0
       listr2: 12.1.0
     transitivePeerDependencies:
       - '@types/node'
